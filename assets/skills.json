@@ -1,0 +1,13 @@
+{
+  "title": "Skill Radar",
+  "_comment": "Self-rated, 0-100. Starting values are a guess from your resume - edit them to taste. 5-8 axes reads best; the Charts workflow redraws the radar on push.",
+  "axes": [
+    { "label": "Computer Vision", "value": 90 },
+    { "label": "LLM & RAG",       "value": 82 },
+    { "label": "Automation",      "value": 86 },
+    { "label": "Python",          "value": 88 },
+    { "label": "Backend / APIs",  "value": 80 },
+    { "label": "Edge / IoT",      "value": 70 },
+    { "label": "MERN / React",    "value": 74 }
+  ]
+}

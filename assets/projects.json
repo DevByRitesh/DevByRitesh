@@ -1,0 +1,33 @@
+{
+  "_comment": "Featured projects, in README order. 'repo' is optional: set it to the exact name of a PUBLIC repo on your account and the card switches to live stars/forks/language on the next workflow run. Without it the card shows the 'stack' list as chips. 'card' fixes the SVG file name the README points at - keep it stable.",
+  "projects": [
+    {
+      "card": "proctoring",
+      "name": "AI Proctoring System",
+      "repo": "",
+      "description": "Real-time exam proctoring with MediaPipe, YOLOv8n and FaceNet. 30 FPS live video, under 120 ms per frame, 94% flagging accuracy across 500+ sessions.",
+      "stack": ["Python", "YOLOv8n", "MediaPipe", "FaceNet", "Docker"]
+    },
+    {
+      "card": "storyboard",
+      "name": "Storyboard Automation",
+      "repo": "",
+      "description": "Turns software manuals into storyboards with zero manual steps. n8n + MistralAI prompt chains + Google Docs API cut turnaround from 3-4 hours to under 60 s.",
+      "stack": ["n8n", "MistralAI", "Docs API", "Python", "Docker"]
+    },
+    {
+      "card": "placealert",
+      "name": "PlaceAlert",
+      "repo": "",
+      "description": "Campus placement platform with role-based access, JWT-secured REST APIs, drive tracking and eligibility filtering. Built for 500+ concurrent users.",
+      "stack": ["React (TS)", "Node.js", "Express", "MongoDB", "JWT"]
+    },
+    {
+      "card": "fish-disease",
+      "name": "Fish Disease Detection",
+      "repo": "",
+      "description": "YOLOv9 detector deployed as a web app at 91% mAP@0.5 with under 200 ms response time. Built during the NASSCOM AI/ML internship.",
+      "stack": ["YOLOv9", "Python", "OpenCV", "Web app"]
+    }
+  ]
+}
